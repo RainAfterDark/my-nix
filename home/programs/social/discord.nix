@@ -99,7 +99,7 @@ in
     # Vanilla RPC works better, but audio is broken
     discord = {
       enable = false;
-      branch = "canary";
+      branches = [ "canary" ];
       openASAR.enable = true;
     };
 
@@ -109,7 +109,7 @@ in
       # https://github.com/Equicord/Equibop/blob/main/src/shared/settings.d.ts
       settings = {
         arRPC = true;
-        discordBranch = "stable";
+        discordBranch = "canary";
         enableSplashScreen = false;
         hardwareAcceleration = false;
         hardwareVideoAcceleration = false;
