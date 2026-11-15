@@ -48,6 +48,7 @@ in
   };
 
   users.users.${username} = {
+    autoSubUidGidRange = true;
     isNormalUser = true;
     description = "${username}";
     extraGroups = [
