@@ -1,5 +1,4 @@
-{ inputs, ... }:
-{
+{ inputs, ... }: {
   imports = [
     inputs.zen-browser.homeModules.beta
     # or inputs.zen-browser.homeModules.twilight
@@ -8,5 +7,8 @@
 
   programs.zen-browser = {
     enable = true;
+    env = {
+      MOZ_ENABLE_WAYLAND = "0";
+    };
   };
 }
